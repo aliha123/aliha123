@@ -6,13 +6,7 @@
 <tr>
 <td width="72%">
 
-## Hi, I'm Aliha 👋
 
-I'm a software engineer and MSc student focused on **applied machine learning, deep learning, and production ML systems**.
-
-I like problems where model quality and software quality matter at the same time: building reliable pipelines, training and evaluating models, debugging experiments, and turning research ideas into systems people can actually use.
-
-```text
 $ whoami
 Aliha Ali
 Applied ML + software engineering
