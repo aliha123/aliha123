@@ -7,65 +7,7 @@
 <td width="72%">
 
 
-$ whoami
-Aliha Ali
-Applied ML + software engineering
-Toronto, Canada
 
-$ current_focus
-semi-supervised learning
-computer vision robustness
-LLM evaluation
-production ML systems
-```
-
-</td>
-<td width="28%" align="center">
-
-### Currently building
-
-`computer vision`  
-`ML evaluation`  
-`LLM systems`  
-`production ML`
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aliha_Ali-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aliha-ali-b769a626a)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-View-7C3AED)](https://alihaapril.wixsite.com/aliha-ali)
-
-</td>
-</tr>
-</table>
-
----
-
-## 🧪 Research lab
-
-| Area | What I'm exploring |
-|---|---|
-| **Computer Vision** | semi-supervised learning, robustness, medical imaging |
-| **Applied ML** | tabular learning, feature engineering, evaluation |
-| **LLM Systems** | evals, grounded generation, AI-assisted workflows |
-| **ML Engineering** | reproducibility, testing, CI, inference-oriented tooling |
-
-### Current build loop
-
-```text
-idea
-  ↓
-prototype
-  ↓
-measure
-  ↓
-debug
-  ↓
-evaluate
-  ↓
-ship
-  ↺
-```
 
 ---
 
